@@ -28,10 +28,20 @@ Starting slirp
 
 ![docker-up](https://i.imgur.com/yNVzBQZ.png)
 
-Abra una segunda terminal y
+Abra una segunda terminal y descargue la imagen desde GitHub.
+
+```console
+gitpod /workspace/dune-basics $ docker pull ghcr.io/cpp-review-dune/introductory-review/dune:latest
+```
+
+Verifique que tiene la imagen `ghcr.io/cpp-review-dune/introductory-review/dune:latest` con el comando de listar imágenes.
 
 ```console
 gitpod /workspace/dune-basics $ docker images
 REPOSITORY                                         TAG                 IMAGE ID            CREATED             SIZE
 ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041215        17 minutes ago      1.13GB
 ```
+
+Finalmente elija donde quiere montar de manera compartida dentro del contenedor, que ya tiene ciertos programas que utilizaremos:
+
+docker run -it --rm  -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
