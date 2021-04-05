@@ -2,13 +2,15 @@ Welcome to the introductory-review wiki!
 
 [`https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review`](https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review)
 
-Abra la terminal y escriba
+Abra la terminal y escriba la secuencia de comandos de abajo.
 
 ```console
 gitpod /workspace/dune-basics $ sudo apt update
 gitpod /workspace/dune-basics $ sudo apt dist-upgrade
 gitpod /workspace/dune-basics $ sudo apt auto-remove
 ```
+
+Ahora activaremos el demonio de docker.
 
 ```console
 gitpod /workspace/dune-basics $ sudo docker-up
@@ -23,6 +25,8 @@ Starting slirp
 * Recommended IP:  10.0.2.100
 * API Socket:      /tmp/slirp4netns-api893444320
 ```
+
+![docker-up](https://i.imgur.com/yNVzBQZ.png)
 
 Abra una segunda terminal y
 
