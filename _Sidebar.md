@@ -1,3 +1,3 @@
-- [a]().
-- [b]().
-- [c]().
+- [Home](https://github.com/cpp-review-dune/introductory-review/wiki/Inicio).
+- [Extensiones](https://github.com/cpp-review-dune/introductory-review/wiki/Extensiones).
+- [Classroom](https://github.com/cpp-review-dune/introductory-review/wiki/Classroom).
