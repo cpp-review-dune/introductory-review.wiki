@@ -1,0 +1,33 @@
+Welcome to the introductory-review wiki!
+
+[`https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review`](https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review)
+
+Abra la terminal y escriba
+
+```console
+gitpod /workspace/dune-basics $ sudo apt update
+gitpod /workspace/dune-basics $ sudo apt dist-upgrade
+gitpod /workspace/dune-basics $ sudo apt auto-remove
+```
+
+```console
+gitpod /workspace/dune-basics $ sudo docker-up
+sent tapfd=5 for tap0
+received tapfd=5
+Starting slirp
+* MTU:             65520
+* Network:         10.0.2.0
+* Netmask:         255.255.255.0
+* Gateway:         10.0.2.2
+* DNS:             10.0.2.3
+* Recommended IP:  10.0.2.100
+* API Socket:      /tmp/slirp4netns-api893444320
+```
+
+Abra una segunda terminal y
+
+```console
+gitpod /workspace/dune-basics $ docker images
+REPOSITORY                                         TAG                 IMAGE ID            CREATED             SIZE
+ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041215        17 minutes ago      1.13GB
+```
