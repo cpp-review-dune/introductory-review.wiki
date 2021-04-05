@@ -45,5 +45,5 @@ ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041
 Finalmente elija donde quiere montar de manera compartida dentro del contenedor, que ya tiene ciertos programas que utilizaremos:
 
 ```console
-docker run -it --rm  -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
+gitpod /workspace/dune-basics $ docker run -it --rm  -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
 ```
