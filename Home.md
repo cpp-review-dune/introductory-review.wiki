@@ -47,3 +47,7 @@ Finalmente elija donde quiere montar de manera compartida dentro del contenedor,
 ```console
 gitpod /workspace/dune-basics $ docker run -it --rm  -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
 ```
+
+Luego de haber practicado C++, no se olvide de apagar su espacio de trabajo desde gitpod.io.
+
+![Stop](https://i.imgur.com/Me5ko4p.png)
