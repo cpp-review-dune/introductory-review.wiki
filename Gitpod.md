@@ -2,6 +2,8 @@
 
 Si ya nos hemos registrado en gitpod, y deseamos empezar a trabajar con un repositorio, por ejemplo con [`https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review`](https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review).
 
+![New workspace](https://i.imgur.com/QilPJ3M.png)
+
 Abra la terminal y escriba la secuencia de comandos de abajo.
 
 ```console
@@ -10,8 +12,7 @@ gitpod /workspace/dune-basics $ sudo apt update
 gitpod /workspace/dune-basics $ sudo apt dist-upgrade
 gitpod /workspace/dune-basics $ sudo apt auto-remove
 ```
-
-Ahora activaremos el demonio de docker.
+Esto nos permitió actualizar el sistema operativo, excepto `docker`. Ahora activaremos el demonio de docker.
 
 ```console
 gitpod /workspace/dune-basics $ sudo docker-up
