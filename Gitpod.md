@@ -51,3 +51,13 @@ gitpod /workspace/dune-basics $ docker run -it --rm  -v $(pwd):/root/work ghcr.i
 Luego de haber practicado C++, no se olvide de apagar su espacio de trabajo desde gitpod.io.
 
 ![Stop](https://i.imgur.com/Me5ko4p.png)
+
+## Nota importante
+
+Para poder subir sus cambios desde Gitpod hacia GitHub necesita habilitar los permisos de escritura en [https://gitpod.io/access-control](https://gitpod.io/access-control) y luego dar click en el botón verde Authorize gitpod-io.
+
+![Enable write permissions](https://i.imgur.com/3cryi5K.jpg)
+
+![Enabled access](https://i.imgur.com/ctHlnsQ.jpg)
+
+![Permissions updated](https://i.imgur.com/2R0Pn6q.jpg)
