@@ -5,6 +5,7 @@ Si ya nos hemos registrado en gitpod, y deseamos empezar a trabajar con un repos
 Abra la terminal y escriba la secuencia de comandos de abajo.
 
 ```console
+gitpod /workspace/dune-basics $ sudo apt-mark hold docker-ce
 gitpod /workspace/dune-basics $ sudo apt update
 gitpod /workspace/dune-basics $ sudo apt dist-upgrade
 gitpod /workspace/dune-basics $ sudo apt auto-remove
