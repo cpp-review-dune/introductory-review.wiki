@@ -6,7 +6,7 @@ Si ya nos hemos registrado en gitpod, y deseamos empezar a trabajar con un repos
 
 Abra la terminal y escriba la secuencia de comandos de abajo.
 
-```console
+```bash
 gitpod /workspace/dune-basics $ sudo apt-mark hold docker-ce
 gitpod /workspace/dune-basics $ sudo apt update
 gitpod /workspace/dune-basics $ sudo apt dist-upgrade
@@ -14,7 +14,7 @@ gitpod /workspace/dune-basics $ sudo apt auto-remove
 ```
 Esto nos permitió actualizar el sistema operativo, excepto [`docker`](https://docs.docker.com/engine/reference/commandline/cli). Ahora activaremos el [daemon](https://es.wikipedia.org/wiki/Daemon_(inform%C3%A1tica)) de docker.
 
-```console
+```bash
 gitpod /workspace/dune-basics $ sudo docker-up
 sent tapfd=5 for tap0
 received tapfd=5
@@ -32,13 +32,13 @@ Starting slirp
 
 Abra una segunda terminal (haga click en abrir nueva terminal, en el menú superior Terminal) y descargue la imagen desde nuestra organización en GitHub.
 
-```console
+```bash
 gitpod /workspace/dune-basics $ docker pull ghcr.io/cpp-review-dune/introductory-review/dune:latest
 ```
 
 Verifique que tiene la imagen `ghcr.io/cpp-review-dune/introductory-review/dune:latest` con el comando de listar imágenes.
 
-```console
+```bash
 gitpod /workspace/dune-basics $ docker images
 REPOSITORY                                         TAG                 IMAGE ID            CREATED             SIZE
 ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041215        17 minutes ago      1.13GB
@@ -46,7 +46,7 @@ ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041
 
 Finalmente elija donde quiere montar de manera compartida dentro del contenedor, que ya tiene ciertos programas que utilizaremos:
 [`docker run`](https://docs.docker.com/engine/reference/commandline/run)
-```console
+```bash
 gitpod /workspace/dune-basics $ docker run -it --rm  -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
 ```
 
