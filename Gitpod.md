@@ -12,7 +12,7 @@ gitpod /workspace/dune-basics $ sudo apt update
 gitpod /workspace/dune-basics $ sudo apt dist-upgrade
 gitpod /workspace/dune-basics $ sudo apt auto-remove
 ```
-Esto nos permitió actualizar el sistema operativo, excepto `docker`. Ahora activaremos el demonio de docker.
+Esto nos permitió actualizar el sistema operativo, excepto [`docker`](https://docs.docker.com/engine/reference/commandline/cli). Ahora activaremos el [daemon](https://es.wikipedia.org/wiki/Daemon_(inform%C3%A1tica)) de docker.
 
 ```console
 gitpod /workspace/dune-basics $ sudo docker-up
@@ -30,7 +30,7 @@ Starting slirp
 
 ![docker-up](https://i.imgur.com/yNVzBQZ.png)
 
-Abra una segunda terminal y descargue la imagen desde GitHub.
+Abra una segunda terminal (haga click en abrir nueva terminal, en el menú superior Terminal) y descargue la imagen desde nuestra organización en GitHub.
 
 ```console
 gitpod /workspace/dune-basics $ docker pull ghcr.io/cpp-review-dune/introductory-review/dune:latest
@@ -45,7 +45,7 @@ ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041
 ```
 
 Finalmente elija donde quiere montar de manera compartida dentro del contenedor, que ya tiene ciertos programas que utilizaremos:
-
+[`docker run`](https://docs.docker.com/engine/reference/commandline/run)
 ```console
 gitpod /workspace/dune-basics $ docker run -it --rm  -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
 ```
