@@ -1,6 +1,6 @@
-Welcome to the introductory-review wiki!
+## Primeros pasos en [Gitpod](https://gitpod.io)
 
-[`https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review`](https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review)
+Si ya nos hemos registrado en gitpod, y deseamos empezar a trabajar con un repositorio, por ejemplo con [`https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review`](https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review).
 
 Abra la terminal y escriba la secuencia de comandos de abajo.
 
