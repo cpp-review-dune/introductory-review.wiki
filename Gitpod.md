@@ -30,24 +30,18 @@ Starting slirp
 
 ![docker-up](https://i.imgur.com/yNVzBQZ.png)
 
-Abra una segunda terminal (haga click en abrir nueva terminal, en el menú superior Terminal) y descargue la imagen desde nuestra organización en GitHub.
+Abra una segunda terminal (haga click en abrir nueva terminal, en el menú superior Terminal) e inicie el contenedor con la imagen respectiva desde nuestra organización en GitHub con [`docker run`](https://docs.docker.com/engine/reference/commandline/run). Además, montaremos dentro del contenedor nuestro espacio de trabajo.
+
+### `dune:latest`
 
 ```bash
-gitpod /workspace/dune-basics $ docker pull ghcr.io/cpp-review-dune/introductory-review/dune:latest
+gitpod /workspace/dune-basics $ docker run -it --rm -h dune-tutorial -v $(pwd):/home/dune-student ghcr.io/cpp-review-dune/introductory-review/dune
 ```
 
-Verifique que tiene la imagen `ghcr.io/cpp-review-dune/introductory-review/dune:latest` con el comando de listar imágenes.
+### `hdnum:latest`
 
 ```bash
-gitpod /workspace/dune-basics $ docker images
-REPOSITORY                                         TAG                 IMAGE ID            CREATED             SIZE
-ghcr.io/cpp-review-dune/introductory-review/dune   latest              7eba02041215        17 minutes ago      1.13GB
-```
-
-Finalmente elija donde quiere montar de manera compartida dentro del contenedor, que ya tiene ciertos programas que utilizaremos:
-[`docker run`](https://docs.docker.com/engine/reference/commandline/run)
-```bash
-gitpod /workspace/dune-basics $ docker run -it --rm -h dune-tutorial -v $(pwd):/root/work ghcr.io/cpp-review-dune/introductory-review/dune bash
+gitpod /workspace/dune-basics $ docker run -it --rm -h hdnum-tutorial -v $(pwd):/home/hdnum-student ghcr.io/cpp-review-dune/introductory-review/hdnum
 ```
 
 Luego de haber practicado C++, no se olvide de apagar su espacio de trabajo desde gitpod.io.
