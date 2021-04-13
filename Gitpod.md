@@ -1,6 +1,9 @@
 ## Primeros pasos en [Gitpod](https://gitpod.io)
 
-Si ya nos hemos registrado en gitpod, y deseamos empezar a trabajar con un repositorio, por ejemplo con [`https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review`](https://gitpod.io#/https://github.com/cpp-review-dune/introductory-review).
+Si ya nos hemos registrado en gitpod, y deseamos empezar a trabajar con un repositorio.
+
+- [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io#/https://github.com/cpp-review-dune/hdnum) `hdnum` repository.
+- [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io#/https://github.com/cpp-review-dune/dune-basics) `dune-basics` repository.
 
 ![New workspace](https://i.imgur.com/QilPJ3M.png)
 
