@@ -35,13 +35,13 @@ Abra una segunda terminal (haga click en abrir nueva terminal, en el menú super
 ### `dune:latest`
 
 ```bash
-gitpod /workspace/dune-basics $ docker run -it --rm -h dune-tutorial -v $(pwd):/home/dune-student ghcr.io/cpp-review-dune/introductory-review/dune
+gitpod /workspace/dune-basics $ docker run -it --rm -h dune-tutorial -v $(pwd):/home/gitpod ghcr.io/cpp-review-dune/introductory-review/dune
 ```
 
 ### `hdnum:latest`
 
 ```bash
-gitpod /workspace/dune-basics $ docker run -it --rm -h hdnum-tutorial -v $(pwd):/home/hdnum-student ghcr.io/cpp-review-dune/introductory-review/hdnum
+gitpod /workspace/dune-basics $ docker run -it --rm -h hdnum-tutorial -v $(pwd):/home/gitpod ghcr.io/cpp-review-dune/introductory-review/hdnum
 ```
 
 Luego de haber practicado C++, no se olvide de apagar su espacio de trabajo desde gitpod.io.
