@@ -60,3 +60,9 @@ Para poder subir sus cambios desde Gitpod hacia GitHub necesita habilitar los pe
 ![Enabled access](https://i.imgur.com/ctHlnsQ.jpg)
 
 ![Permissions updated](https://i.imgur.com/2R0Pn6q.jpg)
+
+Asegúrese que el archivo `make.def` tenga el siguiente contenido o escriba el siguiente comando en la terminal:
+
+```bash
+$ echo -e "CC = clang++\nCCFLAGS = -I\$(HDNUMPATH) -std=c++11 -O3\nGMPCCFLAGS = -DHDNUM_HAS_GMP=1 -I/usr/include\nLFLAGS = -lm\nGMPLFLAGS = -L/usr/lib -lgmpxx -lgmp" > make.def
+```
